@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Aenii ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Allura&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <audio id="backgroundMusic" loop>
+    <source src="music/backsound.mp3" type="audio/mpeg">
+</audio>
+
+    <main class="main-container">
+
+        <!-- HALAMAN 1: MINI GAME CAPYBARA -->
+        <section id="gameScreen" class="screen game-screen active">
+
+            <div class="game-header">
+                <p class="small-label">A LITTLE GIFT FOR YOU</p>
+                <h1>Collect some flowers!</h1>
+                <p class="game-description">
+                    Bantu si capybara mengumpulkan bunga untuk seseorang yang spesial ♡
+                </p>
+            </div>
+
+            <div class="game-counter">
+                <span>🌷</span>
+                <span id="counter">0 / 6</span>
+                <span>🌷</span>
+            </div>
+
+            <div class="garden">
+
+                <div class="capybara">
+                    <div class="capybara-face">🐹</div>
+                    <p>capybara</p>
+                </div>
+
+                <div class="basket-area">
+                    <div class="basket" id="basketFlowers">
+                        <span class="basket-icon">🧺</span>
+                        <div class="basket-content"></div>
+                    </div>
+                    <p>flower basket</p>
+                </div>
+
+                <button class="flower flower-1" data-flower="1">🌼</button>
+                <button class="flower flower-2" data-flower="2">🌷</button>
+                <button class="flower flower-3" data-flower="3">🌻</button>
+                <button class="flower flower-4" data-flower="4">🌸</button>
+                <button class="flower flower-5" data-flower="5">🌺</button>
+                <button class="flower flower-6" data-flower="6">🌼</button>
+
+            </div>
+
+            <p class="game-instruction">
+                Tap the flowers to collect them!
+            </p>
+
+        </section>
+
+
+        <!-- POPUP SELESAI GAME -->
+        <div id="gameModal" class="game-modal">
+            <div class="modal-content">
+                <div class="modal-flower">💐</div>
+                <h2>You did it!</h2>
+                <p>You've collected all the flowers.</p>
+                <button id="toTransition" class="primary-button">
+                    Continue ♡
+                </button>
+            </div>
+        </div>
+
+
+        <!-- HALAMAN 2: TRANSISI CAPYBARA -->
+        <section id="transitionScreen" class="screen transition-screen">
+
+            <div class="pattern-decor">
+                <span>♡</span>
+                <span>🌼</span>
+                <span>♡</span>
+                <span>🌷</span>
+                <span>♡</span>
+                <span>🌸</span>
+                <span>♡</span>
+                <span>🌼</span>
+                <span>♡</span>
+            </div>
+
+            <div class="transition-content">
+                <p class="small-label">A LITTLE SOMETHING</p>
+                <div class="big-capybara">🐹</div>
+                <h1>Flowers for you!</h1>
+                <p>But there's one more thing waiting for you...</p>
+
+                <button id="toEnvelope" class="primary-button">
+                    Let's see ♡
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- HALAMAN 3: AMPLOP -->
+        <section id="envelopeScreen" class="screen envelope-screen">
+
+            <div class="envelope-content">
+                <p class="small-label">A LETTER JUST FOR YOU</p>
+
+                <h1>For Aenii</h1>
+
+                <p class="envelope-description">
+                    Someone has something to tell you...
+                </p>
+
+                <button id="openLetter" class="envelope-button">
+                    <span class="envelope-icon">💌</span>
+                    <span>Tap to open</span>
+                </button>
+
+                <p class="bottom-note">made with love ♡</p>
+            </div>
+
+        </section>
+
+
+        <!-- HALAMAN 4: ISI SURAT -->
+        <section id="letterScreen" class="screen letter-screen">
+            <!-- ANIMASI HUJAN NAMA AENII -->
+<div class="aenii-rain" aria-hidden="true">
+    <span>aenii ♡</span><span>aenii</span>
+    <span>aenii ♡</span><span>aenii</span>
+    <span>aenii ♡</span><span>aenii</span>
+    <span>aenii ♡</span><span>aenii</span>
+    <span>aenii ♡</span><span>aenii</span>
+    <span>aenii ♡</span><span>aenii</span>
+</div>
+
+<!-- KARAKTER KARTUN -->
+<div class="cute-mascots" aria-hidden="true">
+
+    <div class="mascot capy">🐹</div>
+    <div class="mascot bunny">🐰</div>
+    <div class="mascot teddy">🧸</div>
+    <div class="mascot kitty">🐱</div>
+
+</div>
+
+            <div class="letter-container">
+
+                <div class="letter-top">
+                    <p class="small-label">dibaca yaa sayangg</p>
+                    <h1>Untuk Sayangg Aku</h1>
+                    <div class="little-divider">♡ ─── ♡</div>
+                </div>
+
+
+                <!-- BAGIAN PERTAMA -->
+                <article class="letter-section">
+
+                    <p class="letter-paragraph">
+                        aku ga selalu pinter ngungkapin semuanya lewat kata kata, kadang rasa sayang itu lebih sering aku tunjukan lewat hal kecil yang mungkin kamu ga sadar.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        makasih ya udah hadir kamu udah bikin hari hariku berwarna dan jadi alasan aku untuk semangat menjalani hari demi hari
+                    </p>
+
+                    <div class="photo-frame">
+                        <img src="images/foto1.jpg" alt="Foto kenangan pertama">
+                        <div class="photo-placeholder">
+                            <span>📷</span>
+                            <p>your first favorite picture</p>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- BAGIAN KEDUA -->
+                <article class="letter-section second-section">
+
+                    <h2>cantik aku</h2>
+
+                    <p class="letter-paragraph">
+                        yang aku tahu aku bersyukur dipertemukan dengan orang sebaik, seceria, dan sesayang kamu.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        tetap jadi aeni yang aku kenal, tetap jadi alasan aku selalu tersenyum ketika lihat notif kamu.
+                    </p>
+
+                    <p class="letter-paragraph">
+                        aku sayang kamu,aeni. lebih dari yang aku sering ucapka, terimakasih sudah selalu ada.
+                    </p>
+
+                    <div class="photo-frame">
+                        <img src="images/foto2.jpg" alt="Foto kenangan kedua">
+                        <div class="photo-placeholder">
+                            <span>📷</span>
+                            <p>another favorite picture</p>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <!-- PENUTUP SURAT -->
+                <div class="letter-ending">
+                    <div class="ending-heart">♡</div>
+                    <p>kamu adalah jiwa tercantik aku sayang</p>
+                    <span>luff u adikk</span>
+                </div>
+
+                <footer class="letter-footer">
+                    sayanggg aenii ♡
+                </footer>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
