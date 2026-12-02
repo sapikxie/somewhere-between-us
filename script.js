@@ -16,18 +16,16 @@ const toTransition = document.getElementById("toTransition");
 const toEnvelope = document.getElementById("toEnvelope");
 const openLetter = document.getElementById("openLetter");
 
+const backgroundMusic = document.getElementById("backgroundMusic");
 
 // ======================================
 // BACKSOUND
 // ======================================
 
-const backgroundMusic = document.getElementById("backgroundMusic");
-
 if (backgroundMusic) {
     backgroundMusic.volume = 0.35;
     backgroundMusic.loop = true;
 }
-
 
 // ======================================
 // PINDAH HALAMAN
@@ -46,16 +44,14 @@ function showScreen(screen) {
     });
 }
 
-
 // ======================================
-// MINI GAME MENGUMPULKAN BUNGA
+// MINI GAME BUNGA
 // ======================================
 
 let collectedFlowers = 0;
 const totalFlowers = flowers.length;
 
 flowers.forEach((flower) => {
-
     flower.addEventListener("click", () => {
 
         if (flower.classList.contains("collected")) {
@@ -63,7 +59,6 @@ flowers.forEach((flower) => {
         }
 
         flower.classList.add("collected");
-
         collectedFlowers++;
 
         counter.textContent = `${collectedFlowers} / ${totalFlowers}`;
@@ -74,47 +69,44 @@ flowers.forEach((flower) => {
         basketContent.appendChild(flowerEmoji);
 
         if (collectedFlowers === totalFlowers) {
-
             setTimeout(() => {
                 gameModal.classList.add("show");
             }, 600);
-
         }
-
     });
-
 });
-
 
 // ======================================
 // TOMBOL CONTINUE
 // ======================================
 
 toTransition.addEventListener("click", () => {
-
     gameModal.classList.remove("show");
-
     showScreen(transitionScreen);
-
 });
 
-
 // ======================================
-// TOMBOL MENUJU AMPLOP
+// MENUJU AMPLOP
 // ======================================
 
 toEnvelope.addEventListener("click", () => {
-
     showScreen(envelopeScreen);
-
 });
 
-
 // ======================================
-// MEMBUKA SURAT + MEMUTAR MUSIK
+// MEMBUKA SURAT + HUJAN AENII
 // ======================================
 
 openLetter.addEventListener("click", () => {
+
+    // Pindahkan hujan Aenii keluar dari halaman surat
+    // agar tidak terpotong oleh kertas surat.
+
+    const rain = document.querySelector(".aenii-rain");
+
+    if (rain) {
+        document.body.appendChild(rain);
+    }
 
     showScreen(letterScreen);
 
@@ -123,9 +115,7 @@ openLetter.addEventListener("click", () => {
             console.log("Musik belum bisa diputar:", error);
         });
     }
-
 });
-
 
 // ======================================
 // FOTO DAN PLACEHOLDER
@@ -144,12 +134,10 @@ document.querySelectorAll(".photo-frame img").forEach((img) => {
             placeholder.style.display = "flex";
             img.style.display = "none";
         }
-
     }
 
     img.addEventListener("load", checkImage);
     img.addEventListener("error", checkImage);
 
     checkImage();
-
 });
