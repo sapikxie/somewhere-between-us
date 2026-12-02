@@ -793,6 +793,25 @@ button {
         opacity: 0.85;
     }
 
+    /* FIX HUJAN NAMA AENII */
+
+.aenii-rain {
+    z-index: 10 !important;
+    pointer-events: none;
+}
+
+.aenii-rain span {
+    opacity: 0.65;
+    text-shadow:
+        0 1px 3px white,
+        0 0 6px white;
+}
+
+.cute-mascots {
+    z-index: 11 !important;
+    pointer-events: none;
+}
+
     .aenii-rain span {
         font-size: 10px;
     }
